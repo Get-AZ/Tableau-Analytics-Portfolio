@@ -4,6 +4,28 @@
 
 Tableau portfolio by Getamesay Zegeye featuring sales-performance analysis and earthquake geospatial analytics. The repository includes portable Tableau workbooks and their supporting Excel data files.
 
+## System Architecture
+
+```mermaid
+flowchart TD
+  N1["Global Superstore Excel"]
+  N2["Sales workbook"]
+  N3["Sales and returns worksheets"]
+  N4["Sales dashboard"]
+  N5["Earthquake Excel"]
+  N6["Earthquake workbook"]
+  N7["Map, depth and magnitude worksheets"]
+  N8["Geospatial dashboard"]
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N5 --> N6
+  N6 --> N7
+  N7 --> N8
+```
+
+Each workbook uses its accompanying Excel data source and groups the analytical worksheets into dashboard views.
+
 ## Projects
 
 ### 1. Sales Performance Analysis
