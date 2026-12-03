@@ -8,14 +8,14 @@ Tableau portfolio by Getamesay Zegeye featuring sales-performance analysis and e
 
 ```mermaid
 flowchart TD
-  N1["Global Superstore Excel"]
-  N2["Sales workbook"]
-  N3["Sales and returns worksheets"]
-  N4["Sales dashboard"]
-  N5["Earthquake Excel"]
-  N6["Earthquake workbook"]
-  N7["Map, depth and magnitude worksheets"]
-  N8["Geospatial dashboard"]
+  N1["Global Superstore Excel data"]
+  N2["Connect the sales and returns workbook to its data"]
+  N3["Build worksheets for revenue trends, geography, products, and returns"]
+  N4["Explore the sales performance dashboard"]
+  N5["Magnitude-six-and-higher earthquake records in Excel"]
+  N6["Connect the geospatial workbook to its data"]
+  N7["Map epicenters and compare depth, magnitude, and country counts"]
+  N8["Explore the earthquake geospatial dashboard"]
   N1 --> N2
   N2 --> N3
   N3 --> N4
@@ -24,7 +24,7 @@ flowchart TD
   N7 --> N8
 ```
 
-Each workbook uses its accompanying Excel data source and groups the analytical worksheets into dashboard views.
+Each Tableau workbook uses its accompanying Excel file. The sales dashboard combines transaction and return analysis, including geographic drill-down. The earthquake dashboard combines location maps and country summaries with comparisons of depth and magnitude.
 
 ## Projects
 
