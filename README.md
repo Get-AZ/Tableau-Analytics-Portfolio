@@ -6,23 +6,7 @@ Tableau portfolio by Getamesay Zegeye featuring sales-performance analysis and e
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-  N1["`**Choose a Tableau workbook**
-Each workbook uses its own Excel data source and visualizes a separate subject.`"]
-  N2["`**Connect to the Global Superstore workbook data**
-Tableau reads the accompanying Excel file for sales and returns.`"]
-  N3["`**Explore the sales performance dashboard**
-The dashboard presents trends, returns, product comparisons, and maps by geography.`"]
-  N4["`**Connect to the earthquake workbook data**
-Tableau reads the accompanying Excel file of earthquakes with magnitudes of six or higher.`"]
-  N5["`**Explore the geospatial dashboard**
-The dashboard maps earthquake locations and compares depth, magnitude, and country totals.`"]
-  N1 --> N2
-  N2 --> N3
-  N1 --> N4
-  N4 --> N5
-```
+![Tableau Analytics Portfolio system architecture](docs/readme-system-architecture.svg)
 
 Each Tableau workbook uses its accompanying Excel file. The sales dashboard combines transaction and return analysis, including geographic drill-down. The earthquake dashboard combines location maps and country summaries with comparisons of depth and magnitude.
 
